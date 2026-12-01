@@ -1,0 +1,73 @@
+{
+  "indicador": "NV.IND.MANF.ZS",
+  "pais": "El Salvador",
+  "unidad": "Porcentaje del PIB",
+  "fuente": "Banco Mundial",
+  "pregunta": "¿Cómo evolucionará la participación del sector manufacturero en la economía de El Salvador durante los próximos cinco años?",
+  "periodo_inicio": 1965,
+  "periodo_final": 2025,
+  "observaciones": 61,
+  "periodo_entrenamiento": [1965, 2017],
+  "periodo_prueba": [2018, 2025],
+  "mejor_modelo": "Holt",
+  "metricas": [
+    {
+      "Modelo": "Naive",
+      "RMSE": 2.217133,
+      "MAE": 1.897487,
+      "MAPE": 14.122817
+    },
+    {
+      "Modelo": "Holt",
+      "RMSE": 1.943327,
+      "MAE": 1.652554,
+      "MAPE": 12.31303
+    },
+    {
+      "Modelo": "ARIMA",
+      "RMSE": 2.217133,
+      "MAE": 1.897487,
+      "MAPE": 14.122817
+    }
+  ],
+  "pronosticos": [
+    {
+      "anio": 2026,
+      "naive": 12.673684,
+      "holt": 12.576477,
+      "arima": 12.673684
+    },
+    {
+      "anio": 2027,
+      "naive": 12.673684,
+      "holt": 12.473587,
+      "arima": 12.673684
+    },
+    {
+      "anio": 2028,
+      "naive": 12.673684,
+      "holt": 12.370697,
+      "arima": 12.673684
+    },
+    {
+      "anio": 2029,
+      "naive": 12.673684,
+      "holt": 12.267807,
+      "arima": 12.673684
+    },
+    {
+      "anio": 2030,
+      "naive": 12.673684,
+      "holt": 12.164917,
+      "arima": 12.673684
+    }
+  ],
+  "arima": {
+    "modelo": "ARIMA(0,1,0)",
+    "parametros": []
+  },
+  "diagnostico_ljung_box": {
+    "estadistico": 6.18127,
+    "p_valor": 0.799811
+  }
+}
